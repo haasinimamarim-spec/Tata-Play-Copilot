@@ -1,0 +1,146 @@
+{"ticket_id": "T0001", "subscriber_id": "TP02169", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Subscriber ID TP02169. Please cancel my subscription, I am shifting abroad. This is urgent."}
+{"ticket_id": "T0002", "subscriber_id": "TP01419", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01419. The picture is fine but I was charged twice this month and want a refund. This is urgent."}
+{"ticket_id": "T0003", "subscriber_id": "TP01581", "category": "plan_change", "intent": "plan_change", "original_text": "I am closing the account because the price is too high."}
+{"ticket_id": "T0004", "subscriber_id": "TP01501", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP01501. There is no signal on my set top box after the rain."}
+{"ticket_id": "T0005", "subscriber_id": "TP02291", "category": "plan_change", "intent": "plan_change", "original_text": "Auto renew took money from my account but the connection is not active."}
+{"ticket_id": "T0006", "subscriber_id": "TP01801", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01801. I am planning to stop the service, what is the process?"}
+{"ticket_id": "T0007", "subscriber_id": "TP01333", "category": "billing", "intent": "billing_issue", "original_text": "The bill shows an extra add-on pack that I never asked for."}
+{"ticket_id": "T0008", "subscriber_id": "TP01481", "category": "plan_change", "intent": "plan_change", "original_text": "My recharge of INR 999 failed but the money was deducted from my card."}
+{"ticket_id": "T0009", "subscriber_id": "TP01998", "category": "plan_change", "intent": "plan_change", "original_text": "Kindly disconnect my set top box permanently."}
+{"ticket_id": "T0010", "subscriber_id": "TP00113", "category": "signal", "intent": "signal_issue", "original_text": "Can I get HD channels on my current pack?"}
+{"ticket_id": "T0011", "subscriber_id": "TP00236", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP00236. The picture keeps freezing on every channel since this morning. Need a fix immediately."}
+{"ticket_id": "T0012", "subscriber_id": "TP01509", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP01509. Sound is fine but the screen goes black on sports channels."}
+{"ticket_id": "T0013", "subscriber_id": "TP01492", "category": "plan_change", "intent": "plan_change", "original_text": "I am closing the account because the price is too high."}
+{"ticket_id": "T0014", "subscriber_id": "TP00139", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00139. Please remove the add-on pack, I do not use it."}
+{"ticket_id": "T0015", "subscriber_id": "TP00322", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00322. How can I switch to a cheaper plan? This is urgent."}
+{"ticket_id": "T0016", "subscriber_id": "TP02074", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP02074. The picture keeps freezing on every channel since this morning."}
+{"ticket_id": "T0017", "subscriber_id": "TP01832", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01832. Please add a regional language pack to my plan."}
+{"ticket_id": "T0019", "subscriber_id": "TP01529", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP01529. The picture keeps freezing on every channel since this morning."}
+{"ticket_id": "T0020", "subscriber_id": "TP00153", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00153. Auto renew took money from my account but the connection is not active. Please help."}
+{"ticket_id": "T0021", "subscriber_id": "TP01984", "category": "plan_change", "intent": "plan_change", "original_text": "I want to upgrade to the Standard HD plan from my next cycle. Thanks."}
+{"ticket_id": "T0022", "subscriber_id": "TP01941", "category": "billing", "intent": "billing_issue", "original_text": "The bill shows an extra add-on pack that I never asked for."}
+{"ticket_id": "T0023", "subscriber_id": "TP00259", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP00259. Can I get HD channels on my current pack?"}
+{"ticket_id": "T0024", "subscriber_id": "TP00974", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00974. Please add a regional language pack to my plan."}
+{"ticket_id": "T0025", "subscriber_id": "TP01607", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01607. The picture is fine but I was charged twice this month and want a refund."}
+{"ticket_id": "T0026", "subscriber_id": "TP00210", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Payment was made yesterday but the subscription is still off."}
+{"ticket_id": "T0027", "subscriber_id": "TP00282", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00282. I want to close my connection from next month."}
+{"ticket_id": "T0028", "subscriber_id": "TP01583", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Please cancel my subscription, I am shifting abroad."}
+{"ticket_id": "T0029", "subscriber_id": "TP02107", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Subscriber ID TP02107. Payment was made yesterday but the subscription is still off."}
+{"ticket_id": "T0030", "subscriber_id": "TP02135", "category": "billing", "intent": "billing_issue", "original_text": "Subscriber ID TP02135. The bill shows an extra add-on pack that I never asked for."}
+{"ticket_id": "T0031", "subscriber_id": "TP02298", "category": "plan_change", "intent": "plan_change", "original_text": "My recharge of INR 999 failed but the money was deducted from my bank account."}
+{"ticket_id": "T0032", "subscriber_id": "TP02125", "category": "plan_change", "intent": "plan_change", "original_text": "I was charged twice for the January recharge, please return the extra amount."}
+{"ticket_id": "T0033", "subscriber_id": "TP01777", "category": "signal", "intent": "signal_issue", "original_text": "Channels show pixelation every evening and this is the third time I am calling."}
+{"ticket_id": "T0034", "subscriber_id": "TP00916", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00916. I want to upgrade to the Premium plan from my next cycle."}
+{"ticket_id": "T0035", "subscriber_id": "TP00656", "category": "plan_change", "intent": "plan_change", "original_text": "My recharge of INR 449 failed but the money was deducted from my bank account."}
+{"ticket_id": "T0036", "subscriber_id": "TP00348", "category": "signal", "intent": "signal_issue", "original_text": "Sound is fine but the screen goes black on sports channels. Thanks."}
+{"ticket_id": "T0037", "subscriber_id": "TP01960", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP01960. There is no signal on my set top box after the rain."}
+{"ticket_id": "T0038", "subscriber_id": "TP01720", "category": "plan_change", "intent": "plan_change", "original_text": "I am closing the account because the price is too high."}
+{"ticket_id": "T0039", "subscriber_id": "TP02161", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP02161. I want to close my connection from next month."}
+{"ticket_id": "T0040", "subscriber_id": "TP02201", "category": "plan_change", "intent": "plan_change", "original_text": "Please remove the add-on pack, I do not use it."}
+{"ticket_id": "T0041", "subscriber_id": "TP01253", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01253. My last recharge went through fine, now I want to move to the Premium plan."}
+{"ticket_id": "T0042", "subscriber_id": "TP00794", "category": "plan_change", "intent": "plan_change", "original_text": "Kindly disconnect my set top box permanently."}
+{"ticket_id": "T0043", "subscriber_id": "TP00189", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Subscriber ID TP00189. Payment was made yesterday but the subscription is still off."}
+{"ticket_id": "T0044", "subscriber_id": "TP01312", "category": "plan_change", "intent": "plan_change", "original_text": "How can I switch to a cheaper plan?"}
+{"ticket_id": "T0045", "subscriber_id": "TP02231", "category": "signal", "intent": "signal_issue", "original_text": "Can I get HD channels on my current pack?"}
+{"ticket_id": "T0046", "subscriber_id": "TP00979", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00979. Set top box shows error E61 and nothing plays."}
+{"ticket_id": "T0047", "subscriber_id": "TP01639", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Subscriber ID TP01639. Please cancel my subscription, I am shifting abroad."}
+{"ticket_id": "T0048", "subscriber_id": "TP00597", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00597. Please remove the add-on pack, I do not use it."}
+{"ticket_id": "T0049", "subscriber_id": "TP00782", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00782. I was charged twice for the March recharge, please return the extra amount."}
+{"ticket_id": "T0050", "subscriber_id": "TP00507", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP00507. Channels show pixelation every evening and this is the third time I am calling."}
+{"ticket_id": "T0051", "subscriber_id": "TP01731", "category": "plan_change", "intent": "plan_change", "original_text": "How can I switch to a cheaper plan?"}
+{"ticket_id": "T0052", "subscriber_id": "TP00895", "category": "signal", "intent": "signal_issue", "original_text": "Sound is fine but the screen goes black on sports channels. Please help."}
+{"ticket_id": "T0053", "subscriber_id": "TP02222", "category": "plan_change", "intent": "plan_change", "original_text": "I want to upgrade to the Standard HD plan from my next cycle."}
+{"ticket_id": "T0054", "subscriber_id": "TP01440", "category": "plan_change", "intent": "plan_change", "original_text": "The picture is fine but I was charged twice this month and want a refund."}
+{"ticket_id": "T0055", "subscriber_id": "TP02116", "category": "signal", "intent": "signal_issue", "original_text": "Can I get HD channels on my current pack?"}
+{"ticket_id": "T0056", "subscriber_id": "TP02237", "category": "signal", "intent": "signal_issue", "original_text": "Sound is fine but the screen goes black on sports channels. Need a fix immediately."}
+{"ticket_id": "T0057", "subscriber_id": "TP00049", "category": "plan_change", "intent": "plan_change", "original_text": "Please add a regional language pack to my plan."}
+{"ticket_id": "T0058", "subscriber_id": "TP01671", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01671. My recharge of INR 299 failed but the money was deducted from my card."}
+{"ticket_id": "T0060", "subscriber_id": "TP01414", "category": "plan_change", "intent": "plan_change", "original_text": "How can I switch to a cheaper plan?"}
+{"ticket_id": "T0061", "subscriber_id": "TP00034", "category": "signal", "intent": "signal_issue", "original_text": "Sound is fine but the screen goes black on sports channels. Thanks."}
+{"ticket_id": "T0062", "subscriber_id": "TP01923", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Payment was made yesterday but the subscription is still off."}
+{"ticket_id": "T0063", "subscriber_id": "TP02033", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP02033. I am closing the account because the price is too high."}
+{"ticket_id": "T0064", "subscriber_id": "TP02094", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP02094. I want to upgrade to the Premium plan from my next cycle."}
+{"ticket_id": "T0065", "subscriber_id": "TP00811", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00811. My recharge of INR 449 failed but the money was deducted from my UPI account. This is urgent."}
+{"ticket_id": "T0066", "subscriber_id": "TP02255", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP02255. Sound is fine but the screen goes black on sports channels."}
+{"ticket_id": "T0067", "subscriber_id": "TP02208", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP02208. I was charged twice for the February recharge, please return the extra amount."}
+{"ticket_id": "T0068", "subscriber_id": "TP01395", "category": "plan_change", "intent": "plan_change", "original_text": "My recharge of INR 449 failed but the money was deducted from my UPI account."}
+{"ticket_id": "T0069", "subscriber_id": "TP01179", "category": "signal", "intent": "signal_issue", "original_text": "Channels show pixelation every evening and this is the third time I am calling. Please help."}
+{"ticket_id": "T0070", "subscriber_id": "TP01811", "category": "plan_change", "intent": "plan_change", "original_text": "I was charged twice for the February recharge, please return the extra amount. Need a fix immediately."}
+{"ticket_id": "T0071", "subscriber_id": "TP00835", "category": "plan_change", "intent": "plan_change", "original_text": "The picture is fine but I was charged twice this month and want a refund. Need a fix immediately."}
+{"ticket_id": "T0072", "subscriber_id": "TP02326", "category": "plan_change", "intent": "plan_change", "original_text": "I want to upgrade to the Premium Plus plan from my next cycle."}
+{"ticket_id": "T0073", "subscriber_id": "TP02314", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP02314. Kindly disconnect my set top box permanently."}
+{"ticket_id": "T0074", "subscriber_id": "TP00804", "category": "plan_change", "intent": "plan_change", "original_text": "I am planning to stop the service, what is the process?"}
+{"ticket_id": "T0075", "subscriber_id": "TP00755", "category": "plan_change", "intent": "plan_change", "original_text": "Set top box shows error E58 and nothing plays."}
+{"ticket_id": "T0076", "subscriber_id": "TP00860", "category": "plan_change", "intent": "plan_change", "original_text": "Please remove the add-on pack, I do not use it."}
+{"ticket_id": "T0077", "subscriber_id": "TP00478", "category": "signal", "intent": "signal_issue", "original_text": "Channels show pixelation every evening and this is the third time I am calling. Thanks."}
+{"ticket_id": "T0078", "subscriber_id": "TP01460", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01460. Auto renew took money from my account but the connection is not active."}
+{"ticket_id": "T0079", "subscriber_id": "TP00842", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00842. I was charged twice for the January recharge, please return the extra amount."}
+{"ticket_id": "T0080", "subscriber_id": "TP02193", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP02193. Can I get HD channels on my current pack? This is urgent."}
+{"ticket_id": "T0081", "subscriber_id": "TP00572", "category": "signal", "intent": "signal_issue", "original_text": "The picture keeps freezing on every channel since this morning."}
+{"ticket_id": "T0082", "subscriber_id": "TP00727", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00727. I want to close my connection from next month."}
+{"ticket_id": "T0083", "subscriber_id": "TP01158", "category": "billing", "intent": "billing_issue", "original_text": "Subscriber ID TP01158. The bill shows an extra add-on pack that I never asked for."}
+{"ticket_id": "T0084", "subscriber_id": "TP01904", "category": "plan_change", "intent": "plan_change", "original_text": "I want to upgrade to the Standard HD plan from my next cycle. Please help."}
+{"ticket_id": "T0085", "subscriber_id": "TP00663", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00663. Please remove the add-on pack, I do not use it."}
+{"ticket_id": "T0086", "subscriber_id": "TP00992", "category": "plan_change", "intent": "plan_change", "original_text": "I am planning to stop the service, what is the process?"}
+{"ticket_id": "T0087", "subscriber_id": "TP01158", "category": "plan_change", "intent": "plan_change", "original_text": "How can I switch to a cheaper plan? Thanks."}
+{"ticket_id": "T0088", "subscriber_id": "TP00045", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00045. I want to upgrade to the Premium plan from my next cycle."}
+{"ticket_id": "T0089", "subscriber_id": "TP01423", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Subscriber ID TP01423. Payment was made yesterday but the subscription is still off."}
+{"ticket_id": "T0090", "subscriber_id": "TP02146", "category": "plan_change", "intent": "plan_change", "original_text": "I want to upgrade to the Standard HD plan from my next cycle."}
+{"ticket_id": "T0091", "subscriber_id": "TP00708", "category": "plan_change", "intent": "plan_change", "original_text": "My recharge of INR 999 failed but the money was deducted from my bank account."}
+{"ticket_id": "T0092", "subscriber_id": "TP01801", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01801. My recharge of INR 299 failed but the money was deducted from my card. Thanks."}
+{"ticket_id": "T0093", "subscriber_id": "TP02218", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP02218. There is no signal on my set top box after the rain."}
+{"ticket_id": "T0094", "subscriber_id": "TP00991", "category": "cancellation", "intent": "cancel_subscription", "original_text": "I want to cancel my subscription because the picture keeps freezing."}
+{"ticket_id": "T0095", "subscriber_id": "TP01212", "category": "signal", "intent": "signal_issue", "original_text": "The picture keeps freezing on every channel since this morning."}
+{"ticket_id": "T0096", "subscriber_id": "TP00285", "category": "billing", "intent": "billing_issue", "original_text": "The bill shows an extra add-on pack that I never asked for."}
+{"ticket_id": "T0097", "subscriber_id": "TP01307", "category": "billing", "intent": "billing_issue", "original_text": "Subscriber ID TP01307. The bill shows an extra add-on pack that I never asked for."}
+{"ticket_id": "T0098", "subscriber_id": "TP01581", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01581. Please remove the add-on pack, I do not use it. Please help."}
+{"ticket_id": "T0099", "subscriber_id": "TP01699", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Payment was made yesterday but the subscription is still off. Need a fix immediately."}
+{"ticket_id": "T0100", "subscriber_id": "TP01171", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP01171. Channels show pixelation every evening and this is the third time I am calling."}
+{"ticket_id": "T0101", "subscriber_id": "TP00552", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP00552. Channels show pixelation every evening and this is the third time I am calling."}
+{"ticket_id": "T0102", "subscriber_id": "TP01370", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01370. Set top box shows error E57 and nothing plays."}
+{"ticket_id": "T0103", "subscriber_id": "TP00071", "category": "signal", "intent": "signal_issue", "original_text": "There is no signal on my set top box after the rain."}
+{"ticket_id": "T0105", "subscriber_id": "TP01672", "category": "billing", "intent": "billing_issue", "original_text": "Subscriber ID TP01672. The bill shows an extra add-on pack that I never asked for."}
+{"ticket_id": "T0106", "subscriber_id": "TP01749", "category": "plan_change", "intent": "plan_change", "original_text": "My recharge of INR 599 failed but the money was deducted from my bank account."}
+{"ticket_id": "T0107", "subscriber_id": "TP00407", "category": "signal", "intent": "signal_issue", "original_text": "Sound is fine but the screen goes black on sports channels."}
+{"ticket_id": "T0108", "subscriber_id": "TP00703", "category": "signal", "intent": "signal_issue", "original_text": "Can I get HD channels on my current pack?"}
+{"ticket_id": "T0109", "subscriber_id": "TP01183", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01183. Please add a regional language pack to my plan."}
+{"ticket_id": "T0110", "subscriber_id": "TP00447", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Subscriber ID TP00447. I do not want to cancel, but there is no signal since last night."}
+{"ticket_id": "T0111", "subscriber_id": "TP00821", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP00821. The picture keeps freezing on every channel since this morning."}
+{"ticket_id": "T0112", "subscriber_id": "TP01756", "category": "plan_change", "intent": "plan_change", "original_text": "Kindly disconnect my set top box permanently."}
+{"ticket_id": "T0113", "subscriber_id": "TP01288", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP01288. There is no signal on my set top box after the rain."}
+{"ticket_id": "T0114", "subscriber_id": "TP01498", "category": "plan_change", "intent": "plan_change", "original_text": "I am planning to stop the service, what is the process? Please help."}
+{"ticket_id": "T0115", "subscriber_id": "TP00170", "category": "plan_change", "intent": "plan_change", "original_text": "I want to close my connection from next month. Need a fix immediately."}
+{"ticket_id": "T0116", "subscriber_id": "TP01172", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Payment was made yesterday but the subscription is still off. Need a fix immediately."}
+{"ticket_id": "T0117", "subscriber_id": "TP02296", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP02296. Sound is fine but the screen goes black on sports channels."}
+{"ticket_id": "T0118", "subscriber_id": "TP01751", "category": "plan_change", "intent": "plan_change", "original_text": "My recharge of INR 449 failed but the money was deducted from my bank account."}
+{"ticket_id": "T0119", "subscriber_id": "TP01224", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Please cancel my subscription, I am shifting abroad."}
+{"ticket_id": "T0120", "subscriber_id": "TP01583", "category": "billing", "intent": "billing_issue", "original_text": "Subscriber ID TP01583. The bill shows an extra add-on pack that I never asked for."}
+{"ticket_id": "T0121", "subscriber_id": "TP01005", "category": "plan_change", "intent": "plan_change", "original_text": "Please remove the add-on pack, I do not use it."}
+{"ticket_id": "T0122", "subscriber_id": "TP01273", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP01273. Can I get HD channels on my current pack?"}
+{"ticket_id": "T0123", "subscriber_id": "TP02331", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Subscriber ID TP02331. Payment was made yesterday but the subscription is still off. Need a fix immediately."}
+{"ticket_id": "T0124", "subscriber_id": "TP01181", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01181. Set top box shows error E81 and nothing plays."}
+{"ticket_id": "T0125", "subscriber_id": "TP01794", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Subscriber ID TP01794. Payment was made yesterday but the subscription is still off."}
+{"ticket_id": "T0126", "subscriber_id": "TP01045", "category": "plan_change", "intent": "plan_change", "original_text": "I was charged twice for the January recharge, please return the extra amount."}
+{"ticket_id": "T0127", "subscriber_id": "TP00750", "category": "plan_change", "intent": "plan_change", "original_text": "Please add a regional language pack to my plan."}
+{"ticket_id": "T0128", "subscriber_id": "TP00693", "category": "signal", "intent": "signal_issue", "original_text": "Subscriber ID TP00693. Can I get HD channels on my current pack?"}
+{"ticket_id": "T0129", "subscriber_id": "TP02293", "category": "plan_change", "intent": "plan_change", "original_text": "I am planning to stop the service, what is the process? Need a fix immediately."}
+{"ticket_id": "T0130", "subscriber_id": "TP00610", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Payment was made yesterday but the subscription is still off."}
+{"ticket_id": "T0131", "subscriber_id": "TP01256", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01256. Auto renew took money from my account but the connection is not active. Thanks."}
+{"ticket_id": "T0132", "subscriber_id": "TP01092", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP01092. Set top box shows error E85 and nothing plays."}
+{"ticket_id": "T0133", "subscriber_id": "TP00477", "category": "plan_change", "intent": "plan_change", "original_text": "The picture is fine but I was charged twice this month and want a refund. This is urgent."}
+{"ticket_id": "T0134", "subscriber_id": "TP02137", "category": "plan_change", "intent": "plan_change", "original_text": "I am closing the account because the price is too high."}
+{"ticket_id": "T0135", "subscriber_id": "TP02029", "category": "plan_change", "intent": "plan_change", "original_text": "Auto renew took money from my account but the connection is not active."}
+{"ticket_id": "T0136", "subscriber_id": "TP02248", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Subscriber ID TP02248. I do not want to cancel, but there is no signal since last night. Please help."}
+{"ticket_id": "T0137", "subscriber_id": "TP00639", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00639. Kindly disconnect my set top box permanently. Please help."}
+{"ticket_id": "T0138", "subscriber_id": "TP00801", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00801. My recharge of INR 599 failed but the money was deducted from my bank account. Need a fix immediately."}
+{"ticket_id": "T0139", "subscriber_id": "TP02382", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP02382. Please add a regional language pack to my plan."}
+{"ticket_id": "T0140", "subscriber_id": "TP01063", "category": "plan_change", "intent": "plan_change", "original_text": "The picture is fine but I was charged twice this month and want a refund. Thanks."}
+{"ticket_id": "T0142", "subscriber_id": "TP00669", "category": "signal", "intent": "signal_issue", "original_text": "Channels show pixelation every evening and this is the third time I am calling."}
+{"ticket_id": "T0143", "subscriber_id": "TP00881", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00881. I am closing the account because the price is too high."}
+{"ticket_id": "T0144", "subscriber_id": "TP01416", "category": "signal", "intent": "signal_issue", "original_text": "There is no signal on my set top box after the rain."}
+{"ticket_id": "T0145", "subscriber_id": "TP01441", "category": "plan_change", "intent": "plan_change", "original_text": "My recharge of INR 449 failed but the money was deducted from my card."}
+{"ticket_id": "T0146", "subscriber_id": "TP00019", "category": "plan_change", "intent": "plan_change", "original_text": "Auto renew took money from my account but the connection is not active."}
+{"ticket_id": "T0147", "subscriber_id": "TP00659", "category": "plan_change", "intent": "plan_change", "original_text": "Subscriber ID TP00659. Please add a regional language pack to my plan."}
+{"ticket_id": "T0148", "subscriber_id": "TP01274", "category": "plan_change", "intent": "plan_change", "original_text": "I was charged twice for the February recharge, please return the extra amount."}
+{"ticket_id": "T0149", "subscriber_id": "TP01838", "category": "plan_change", "intent": "plan_change", "original_text": "I want to upgrade to the Standard HD plan from my next cycle."}
+{"ticket_id": "T0150", "subscriber_id": "TP02338", "category": "cancellation", "intent": "cancel_subscription", "original_text": "Subscriber ID TP02338. Payment was made yesterday but the subscription is still off."}
